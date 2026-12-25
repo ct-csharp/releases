@@ -1,10 +1,10 @@
 {
   "systemId": "ct_prime_orca",
-  "version": "2026.12.24.1",
-  "publishedAt": "2026-12-24T21:55:57Z",
+  "version": "2026.12.25",
+  "publishedAt": "2026-12-25T22:54:10Z",
   "minimumVersion": "2026.01.01",
-  "packageUrl": "https://github.com/ct-csharp/releases/releases/download/ct_prime_orca-2026.12.24.1/CodeTec-Prime-Orca-Setup-2026.12.24.1.msi",
-  "sha256": "cea146926c2b725bb64f4bc9cda0147dd175d9a3171a7e767379f690ad27a1ee",
-  "releaseNotesUrl": "https://github.com/ct-csharp/releases/releases/tag/ct_prime_orca-2026.12.24.1",
+  "packageUrl": "https://github.com/ct-csharp/releases/releases/download/ct_prime_orca-2026.12.25/CodeTec-Prime-Orca-Setup-2026.12.25.msi",
+  "sha256": "65371746e174586290aef95d364eb9208d12a460f0eb62a05f94f99903295590",
+  "releaseNotesUrl": "https://github.com/ct-csharp/releases/releases/tag/ct_prime_orca-2026.12.25",
   "mandatory": false
 }
