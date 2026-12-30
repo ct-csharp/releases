@@ -1,10 +1,10 @@
 {
   "systemId": "ct_prime",
-  "version": "2026.12.27",
-  "publishedAt": "2026-12-28T12:53:46Z",
+  "version": "2026.12.30",
+  "publishedAt": "2026-12-30T15:19:24Z",
   "minimumVersion": "2026.01.01",
-  "packageUrl": "https://github.com/ct-csharp/releases/releases/download/ct_prime-2026.12.27/CodeTec-Prime-Setup-2026.12.27.msi",
-  "sha256": "56e474aae46a2587269ba7889becb41295b1e7da2573c4db3b76ef8289fc976c",
-  "releaseNotesUrl": "https://github.com/ct-csharp/releases/releases/tag/ct_prime-2026.12.27",
+  "packageUrl": "https://github.com/ct-csharp/releases/releases/download/ct_prime-2026.12.30/CodeTec-Prime-Setup-2026.12.30.msi",
+  "sha256": "b2067f0004bb413da7bffc6835013377a21399029d2141d882726e9fa314dbf9",
+  "releaseNotesUrl": "https://github.com/ct-csharp/releases/releases/tag/ct_prime-2026.12.30",
   "mandatory": false
 }
